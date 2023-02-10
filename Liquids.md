@@ -11,7 +11,7 @@ There are 2 types of liquids
 
 * Contaminated water: Can be obtained taking the water from the river or the sea. 
 
-* Clear water: Can be obtained from the dispensers around the map OR cleaning the contaminated water using the water cleaner.
+* Clean water: Can be obtained from the dispensers around the map OR cleaning the contaminated water using the water cleaner.
 
 Bath sinks doesn't have water because of the time between the start of the zombie strain
 
