@@ -5,7 +5,7 @@ This liquid bar starts decreasing upon time and depending on your actions, sprin
 
 If the liquid bar reaches 0, your player will receive 1/2 heart of damage, it can't be protected with armor, it damages your real heal. Once you get this point you can avoid the death getting saturation to health your life from eating, drinking a liquid or eating something that brings liquids too.
 
-# Liquids
+# Liquid types
 
 There are 2 types of liquids
 
