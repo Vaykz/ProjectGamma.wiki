@@ -10,7 +10,7 @@ Dispenser that can be found around the map, this dispenser storage water.
 
 ## Water cleaner
 
-Useful to get clean water, it needs **contaminated water** on the first slot, and **gas** on the bottom slow. After a couple of seconds, the contaminated water will become clean water. The gas will be reduced, so keep in mind that.
+Can be found in structures around the city. Useful to get clean water, it needs **contaminated water** on the first slot, and **gas** on the bottom slow. After a couple of seconds, the contaminated water will become clean water. The gas will be reduced, so keep in mind that.
 
 ![watercleaner](https://user-images.githubusercontent.com/89271913/218169536-f57bb779-01d2-4463-a146-d08d4ee7fd9d.png)
 
