@@ -11,7 +11,9 @@ There is no experience points that comes from mobs or cooking, now the commonly 
 
 # Disconnected player
 
-Once you leave the server, you leave a player on the position where you were. This player can be right clicked and your inventory will be displayed, people can take/place items from your inventory, and once you join again, your inventory will get updated. 
-As a tip, be careful where you disconnect. 
-
+Once you leave the server, you leave a player on the position where you were.
 ![playerdisconnect](https://user-images.githubusercontent.com/89271913/218282046-dc15f9e3-747d-494a-a8d4-f2efde86f713.png)
+This player can be right clicked and your inventory will be displayed, people can take/place items from your inventory, and once you join again, your inventory will get updated. 
+As a tip, be careful where you disconnect. 
+![image](https://user-images.githubusercontent.com/89271913/218284513-7b4fa0cb-d2a5-477e-821d-b18b1c674c31.png)
+**DON'T LEAVE ITEMS ON THE EMPTY PLACES, THEY WILL GET DELETED.**
