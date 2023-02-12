@@ -1,3 +1,5 @@
+# Custom foods
+
 Vanilla food is not available on this map, but you have new custom foods to play with.
 The main topics to know here is the status food and the type of foods.
 
