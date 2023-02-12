@@ -49,6 +49,25 @@ Cure: Bandages
 
 ## Stomach flu
 
+Information: Got in case eating raw food or contaminated food.
+Avoid: Clean what you eat/drink and cook the food.
+Symptomps: You go to poop more common and you get dehytrated. 
+Cure: Antibiotics
+
 ## Muscle pain
 
+Information: Got in some diseases, it is not got directly, but undirectly from another diseases
+Avoid: Avoid getting sick.
+Symptomps: You get tired faster (stamina) and you are weakness (your melee damages are weaker, disabled attack with hand)
+Cure: Analgesic
+
 ## Zombie infection
+
+Information: Got in case a zombie hits you. (5%)
+Avoid: Avoid zombie hits.
+Symptomps:
+   1) You get influenza
+   2) You get nausea sometimes + Muscle pain
+   3) You become a zombie.
+Cure: none
+
