@@ -71,3 +71,13 @@ Symptomps:
    3) You become a zombie.
 Cure: none
 
+# Most wanted
+
+Most wanted is a militar activity where someone is wanted dead.
+
+- It longs 20 minutes.
+- If the wanted deads, the killer will get a Military Crate.
+- If the wanted survives, he will receive a Survivor Crate.
+- The position of the "wanted" is broadcasted to the server each 1 min.
+
+- Get disconnected from this activity has a penalization of -30% of your max health. It is permanently and can be stacked.
