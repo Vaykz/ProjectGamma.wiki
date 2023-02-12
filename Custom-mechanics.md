@@ -41,6 +41,7 @@ Avoid: stop swimming or going inside a house.
 Symptomps: Muscle pain + cough
 Cure: Antibiotic
 
+
 > Cough makes noise and attract zombies.
 
 ## Conjunctivitis
@@ -49,6 +50,7 @@ Information: Got in case a hit lands in a unlucky place of your body.
 Avoid: Avoid hits and stay away from the danger.
 Symptomps: Problems on eyes that leads on blindness.
 Cure: Antibiotic
+
 
 ## Bleeding
 
@@ -64,12 +66,14 @@ Avoid: Clean what you eat/drink and cook the food.
 Symptomps: You go to poop more common and you get dehytrated. 
 Cure: Antibiotics
 
+
 ## Muscle pain
 
 Information: Got in some diseases, it is not got directly, but undirectly from another diseases
 Avoid: Avoid getting sick.
 Symptomps: You get tired faster (stamina) and you are weakness (your melee damages are weaker, disabled attack with hand)
 Cure: Analgesic
+
 
 ## Zombie infection
 
@@ -80,6 +84,7 @@ Symptomps:
    2) You get nausea sometimes + Muscle pain
    3) You become a zombie.
 Cure: none
+
 
 # Most wanted
 
