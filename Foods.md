@@ -10,7 +10,7 @@ Some foods doesn't get status since they don't rot.
 
 # Food list
 
-Take note that some of them can only be eaten if they get opened before, in that case, a can opener is necessary
+Take note that some of them can only be eaten if they get opened before, in that case, a **can opener** is necessary
 
 > To use the can opener hold it in the mainhand and take what you want to open in your left hand, then right click.
 
