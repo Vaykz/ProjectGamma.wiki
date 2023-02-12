@@ -22,6 +22,16 @@ As a tip, be careful where you disconnect.
 
 **DON'T LEAVE ITEMS ON THE EMPTY PLACES, THEY WILL GET DELETED.**
 
+# Pooping
+
+Pooping on this survival is normal, sometimes you will need to poop.
+
+- You will receive a message when you are close to poop
+- You can force poop running /poop
+- Once you poop, you will get slowness for 5 seconds and then poop (This slowness can be dangerous in case of danger, so be careful with this value)
+
+![poop](https://user-images.githubusercontent.com/89271913/218336856-32938224-ce03-4196-8a76-933b8072e50c.png)
+
 # Diseases
 
 ## Influenza
