@@ -37,7 +37,7 @@ Pooping on this survival is normal, sometimes you will need to poop.
 ## Influenza
 
 * Information: Got because of swimming on water - walking **outside** when raining/snowing.
-* Avoid: stop swimming or going inside a house.
+* Avoid: Stop swimming or going inside a house.
 * Symptomps: Muscle pain + cough
 * Cure: Antibiotic
 
