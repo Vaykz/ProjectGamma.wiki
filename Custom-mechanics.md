@@ -23,11 +23,11 @@ As a tip, be careful where you disconnect.
 
 # Pooping
 
-Pooping on this survival is normal, sometimes you will need to poop.
+Pooping on this server is normal, sometimes you will need to poop.
 
 - You will receive a message when you are close to poop
-- You can force poop running /poop
-- Once you poop, you will get slowness for 5 seconds and then poop (This slowness can be dangerous in case of danger, so be careful with this value)
+- You can force poop running /poop just if you have enough desire to poop
+- Once you start pooping you will get slowness for 5 seconds and then poop (As a tip, this slowness can be dangerous because it reduces your movement speed)
 
 ![poop](https://user-images.githubusercontent.com/89271913/218336856-32938224-ce03-4196-8a76-933b8072e50c.png)
 
@@ -44,14 +44,14 @@ Pooping on this survival is normal, sometimes you will need to poop.
 
 ## Conjunctivitis
 
-* Information: Got in case a hit lands in a unlucky place of your body.
+* Information: Got in case a hit lands in a unlucky place of your body. 
 * Avoid: Avoid hits and stay away from the danger.
 * Symptomps: Problems on eyes that leads on blindness.
 * Cure: Antibiotic
 
 ## Bleeding
 
-* Information: Got in case of hits.
+* Information: Got in case of bullet hits.
 * Avoid: Avoid hits and stay away from the danger.
 * Symptomps: Damage constantly each "x" seconds, bleeding particles.
 * Cure: Bandages
@@ -83,11 +83,11 @@ Pooping on this survival is normal, sometimes you will need to poop.
 
 # Most wanted
 
-Most wanted is a militar activity where someone is wanted dead.
+Most wanted is a militar activity where someone random on the server is wanted as dead.
 
 - It longs 20 minutes.
-- If the wanted deads, the killer will get a Military Crate.
-- If the wanted survives, he will receive a Survivor Crate.
+- If the wanted deads, the killer will get a **Military Crate**.
+- If the wanted survives, he will receive a **Survivor Crate**.
 - The position of the "wanted" is broadcasted to the server each 1 min.
 
 - Get disconnected from this activity has a penalization of -30% of your max health. It is permanently and can be stacked.
