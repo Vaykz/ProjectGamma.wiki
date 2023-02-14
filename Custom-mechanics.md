@@ -2,12 +2,11 @@ Here you can learn custom mechanics normal in this game, that will happen always
 
 # Stamina
 
-There is no experience points that comes from mobs or cooking, now the commonly know "experience bar" is a stamina bar, jumping or sprinting decreases it. Once it reaches a low value, your steps will be slower than before.
+There is no experience points that comes from mobs or cooking, now the commonly known "experience bar" is a stamina bar, jumping or sprinting decreases it. Once it reaches a low value, your steps will be slower than before (You will get tired = slowness).
 
 ![image](https://user-images.githubusercontent.com/89271913/218282486-4d455b7e-2e90-405c-b119-c5e8e573e0d5.png)
 
 > The number 100 doesn't mean anything.
-
 
 # Disconnected player
 
