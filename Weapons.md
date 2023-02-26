@@ -18,14 +18,14 @@ Also can be decreased hitting melee with the weapon.
 The durability of the weapon affects the damage of itself.
 For example:
 
-Durability 100 -> Damage 100
-Durability 60 -> Damage 60
+* Durability 100 -> Damage 100
+* Durability 60 -> Damage 60
 
 The damage can't decrease more than 40% of the max damage, this means
 
-Durability 40 -> Damage 40
-Durability 30 -> Damage 40
-Durability 5 -> Damage 40
+* Durability 40 -> Damage 40
+* Durability 30 -> Damage 40
+* Durability 5 -> Damage 40
 
 Once the durability reaches 0 the weapon is unusable
 
@@ -113,29 +113,179 @@ Munition: The munition that the weapon uses
 
 ## Shotguns (10%)
 * Short shotgun
+  * Reload time: 3s
+  * Bullets per shot: 4
+  * Sensibility to precision: 4-5
+  * Recoil: 5-12
+  * Damage: 6
+  * Capacity: 2
+  * Munition: Calibre-12
 * S686
-* Espingarda militar
+  * Reload time: 2s
+  * Bullets per shot: 8
+  * Sensibility to precision: 0-2
+  * Recoil: 4-16
+  * Damage: 5
+  * Capacity: 2
+  * Munition: Calibre-12
+* Espingard militar
+  * Reload time: 3s
+  * Bullets per shot: 8
+  * Sensibility to precision: 2-4
+  * Recoil: 2-7
+  * Damage: 5
+  * Capacity: 8
+  * Munition: Calibre-12
 * S12K
-## Rifles
+  * Reload time: 2s
+  * Bullets per shot: 8
+  * Sensibility to precision: 2-5
+  * Recoil: 3-9
+  * Damage: 5
+  * Capacity: 5
+  * Munition: Calibre-12
+
+## Rifles (5%)
 * SCAR-L
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 2-4
+  * Recoil: 3-5
+  * Damage: 6
+  * Capacity: 30
+  * Munition: 5.56mm
 * M4A1
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 1-3
+  * Recoil: 5-6
+  * Damage: 6
+  * Capacity: 30
+  * Munition: 5.56mm
 * FAL
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 1-3
+  * Recoil: 1-3
+  * Damage: 9
+  * Capacity: 20
+  * Munition: 7.62mm
 * AK-47
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 1-3
+  * Recoil: 5-6
+  * Damage: 7
+  * Capacity: 30
+  * Munition: 7.62mm
 * M16A4
+  * Reload time: 3s
+  * Bullets per shot: 3
+  * Sensibility to precision: 0-1
+  * Recoil: 3-6
+  * Damage: 6
+  * Capacity: 30
+  * Munition: 5.56mm
 * FAMAS
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 1-3
+  * Recoil: 2-5
+  * Damage: 5
+  * Capacity: 30
+  * Munition: 5.56mm
 * MK-47 MUTANT
-## Subfusil
+  * Reload time: 3s
+  * Bullets per shot: 2
+  * Sensibility to precision: 2-4
+  * Recoil: 4-7
+  * Damage: 8
+  * Capacity: 30
+  * Munition: 7.62mm
+
+## Subfusil (3%)
 * MP7
+  * Reload time: 2s
+  * Bullets per shot: 1
+  * Sensibility to precision: 2-3
+  * Recoil: 4-5
+  * Damage: 7
+  * Capacity: 19
+  * Munition: 9mm
 * P90
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 2-3
+  * Recoil: 3-4
+  * Damage: 5
+  * Capacity: 50 
+  * Munition: 9mm
 * PP-16 Bizon
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 2-3
+  * Recoil: 3-5
+  * Damage: 4
+  * Capacity: 53
+  * Munition: 9mm
 * Thompson
+  * Reload time: 3s
+  * Bullets per shot: 
+  * Sensibility to precision: 2-3
+  * Recoil: 3-4
+  * Damage: 6
+  * Capacity: 30 
+  * Munition: .45mm
 * Vector K10
+  * Reload time: 3s
+  * Bullets per shot: 1
+  * Sensibility to precision: 2-3
+  * Recoil: 3-4
+  * Damage: 8
+  * Capacity: 30 
+  * Munition: 9mm
 * Micro UZI
+  * Reload time: 3s
+  * Bullets per shot: 
+  * Sensibility to precision: 2-3
+  * Recoil: 4-6
+  * Damage: 5
+  * Capacity: 32 
+  * Munition: 9mm
+
 ## Snipers
 * M82
+  * Reload time: 7s
+  * Bullets per shot: 1
+  * Sensibility to precision: 0-1
+  * Recoil: 12-24
+  * Damage: 25
+  * Capacity: 10
+  * Munition: .300Magnum
 * Kar98k
+  * Reload time: 5s
+  * Bullets per shot: 1
+  * Sensibility to precision: 0-1
+  * Recoil: 5-20
+  * Damage: 18
+  * Capacity: 5
+  * Munition: 7.62mm
 * Dragunov SVD
+  * Reload time: 4s
+  * Bullets per shot: 1
+  * Sensibility to precision: 1-1
+  * Recoil: 5-14
+  * Damage: 8
+  * Capacity: 10
+  * Munition: 7.62mm
 * AWP
+  * Reload time: 5s
+  * Bullets per shot: 1
+  * Sensibility to precision: 
+  * Recoil: 6-20
+  * Damage: 21
+  * Capacity: 20
+  * Munition: .300Magnum
 
 # Melee weapons
 
