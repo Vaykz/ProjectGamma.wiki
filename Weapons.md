@@ -2,11 +2,13 @@ You have to survive in a world colapsed of zombies, so you have to kill them oth
 
 # Ranged weapons
 
-Controls:
+## Controls
 * RIGHT CLICK to shot.
 * LEFT CLICK to aim.
 * SHIFT + LEFT CLICK to reload all the ammo.
 * SHIFT + Q to reload only one bullet.
+
+## Precision
 
 The precision of the weapon will be depending on the weapon and depending on your actions:
 * Jumping decrease your precision for a while
@@ -28,6 +30,7 @@ All these weapons need a certain type of bullet. These are:
 
 ## Pistols
 * Five seven
+* * Loading time: 3s
 * B23R
 * Glock-18
 * Desert Eagle
