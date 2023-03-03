@@ -111,3 +111,24 @@ Weight is implented on this survival, depending on the items you take the weight
 Each item have its own weight, and some (for example bullets) have no weight
 
 Once your weight is over your maximum, you won't be able to walk.
+
+# Running
+
+Your steps make sounds when sprinting, that causes a 10% of probability to draw attention to nearby mobs.
+
+# Player name
+
+The usual name of your player doesn't exist, you are a survivor on this world, each of you will have a number as representation, the whole tag is:
+* Survivor <number>
+* Survivor 777
+
+# Chat
+
+The usual chat doesn't work as normal, there are 3 cases:
+
+* Players around 20 blocks
+   * They will receive the message completely
+* Players around 45 blocks
+   * They will receive 40% of the message correctly. Keep in mind that this means the longer the message you write, the more letters will get changed.
+* Players further than 45 blocks
+   * They don't receive the message
