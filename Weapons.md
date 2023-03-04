@@ -92,7 +92,7 @@ Munition: The munition that the weapon uses
   * Sensibility to precision: 0-1
   * Recoil: 10-15
   * Damage: 16
-  * Capacity: 20
+  * Capacity: 9
   * Munition: 9mm
 * Revolver
   * Reload time: 6s
