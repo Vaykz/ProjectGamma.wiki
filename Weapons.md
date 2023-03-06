@@ -289,15 +289,192 @@ Munition: The munition that the weapon uses
 
 # Melee weapons
 
-* Katana
-* Knife
-* Pan
-* Wrench
-* Hammer
+Here a couple of new features are added, these are:
+
+- THE ATTACK WON'T MAKE DAMAGE IF THE CHARGE BAR IS NOT AT FULL
+- Durability: The durability of the weapon, each hit decreases it on 1.
+- Damage: It is between 2 numbers, its pure RNG
+- Range: The range on BLOCKS to attack a mob with that weapon (a spoon can't hit as far as a Katana).
+- Attack speed: Percentage of the speed attack respect the default hand speed attack (100% means the speed attack of the hand, 50% means half the speed attack of the hand)
+- Knockback: true / false
+
+* Shield
+   * Durability: 150
+   * Damage: 3-3
+   * Range: 3.2
+   * Attack speed: 8.75%
+   * Knockback: true
+* Spoon
+   * Durability: 10
+   * Damage: 2-2
+   * Range: 2.7
+   * Attack speed: 87.5%
+   * Knockback: false
+* Stake
+   * Durability: 35
+   * Damage: 3-5
+   * Range: 3
+   * Attack speed: 62.5%
+   * Knockback: false
+* Big Stake
+   * Durability: 60
+   * Damage: 4-5
+   * Range: 3.5
+   * Attack speed: 50%
+   * Knockback: true
 * Fork
-* Brat
+   * Durability: 15
+   * Damage: 2-3
+   * Range: 2.7
+   * Attack speed: 82.5%
+   * Knockback: false
+* Saw (1st version)
+   * Durability: 35
+   * Damage: 2-3
+   * Range: 4
+   * Attack speed: 57.5%
+   * Knockback: false
+* Saw (2nd version)
+   * Durability: 30
+   * Damage: 2-3
+   * Range: 4
+   * Attack speed: 50%
+   * Knockback: false
 * Scissors
-* Extinguisher
+   * Durability: 15
+   * Damage: 2-4
+   * Range: 3
+   * Attack speed: 75%
+   * Knockback: false
+* Trident
+   * Durability: 65
+   * Damage: 5-6
+   * Range: 4
+   * Attack speed: 25%
+   * Knockback: false
+> Can be launched, hitting by launch makes the same damage
+* Wrench
+   * Durability: 100
+   * Damage: 1-4
+   * Range: 3
+   * Attack speed: 42.5%
+   * Knockback: false
+* Bat
+   * Durability: 45
+   * Damage: 5-6
+   * Range: 3.5
+   * Attack speed: 25%
+   * Knockback: true
+* Spiked bat
+   * Durability: 65
+   * Damage: 6-8
+   * Range: 3.5
+   * Attack speed: 22.5%
+   * Knockback: true
+* Brat
+   * Durability: 40
+   * Damage: 3-4
+   * Range: 4
+   * Attack speed: 45%
+   * Knockback: true
+* Chainsaw
+   * Durability: 150
+   * Damage: 5-5
+   * Range: 3.5
+   * Attack speed: 87.5%
+   * Knockback: false
+* Drill (1st version)
+   * Durability: 40
+   * Damage: 2-3
+   * Range: 3
+   * Attack speed: 55%
+   * Knockback: false
+* Drill (2nd version)
+   * Durability: 45
+   * Damage: 2-3
+   * Range: 3.5
+   * Attack speed: 60%
+   * Knockback: false
+* Electrified stick
+   * Durability: 60
+   * Damage: 3-4
+   * Range: 4
+   * Attack speed: 15%
+   * Knockback: false
+> Hitting an entity/player makes them unmovable for 3 seconds
+* Extintor
+   * Durability: 200
+   * Damage: 7-8
+   * Range: 3
+   * Attack speed: 7.5%
+   * Knockback: true
+* Axe
+   * Durability: 85
+   * Damage: 10-12
+   * Range: 4
+   * Attack speed: 7.5%
+   * Knockback: true
+* Hammer
+   * Durability: 50
+   * Damage: 3-4
+   * Range: 3
+   * Attack speed: 42.5%
+   * Knockback: true
+* Knife
+   * Durability: 55
+   * Damage: 4-6
+   * Range: 3
+   * Attack speed: 62.5%
+   * Knockback: false
+* Machete
+   * Durability: 75
+   * Damage: 5-7
+   * Range: 3.5
+   * Attack speed: 45%
+   * Knockback: true
+* Shovel
+   * Durability: 75
+   * Damage: 4-7
+   * Range: 4
+   * Attack speed: 20%
+   * Knockback: true
+* Pan
+   * Durability: 95
+   * Damage: 5-6
+   * Range: 3.5
+   * Attack speed: 15%
+   * Knockback: true
+* Pickaxe
+   * Durability: 85
+   * Damage: 6-15
+   * Range: 4.5
+   * Attack speed: 11.25%
+   * Knockback: true
+* Pipe
+   * Durability: 105
+   * Damage: 5-7
+   * Range: 4
+   * Attack speed: 12.5%
+   * Knockback: true
+* Mower
+   * Durability: 125
+   * Damage: 4-4
+   * Range: 3.5
+   * Attack speed: 75%
+   * Knockback: false
+* Hoe v1(ITEM USED ON FARMER ROLE - NOT RECOMMENDED TO USE AS MEELE WEAPON)
+   * Durability: 100
+   * Damage: 1-3
+   * Range: 3.5
+   * Attack speed: 42.5%
+   * Knockback: false
+* Hoe v2(ITEM USED ON FARMER ROLE - NOT RECOMMENDED TO USE AS MEELE WEAPON)
+   * Durability: 100
+   * Damage: 1-3
+   * Range: 3.5
+   * Attack speed: 42.5%
+   * Knockback: false
+
 
 # Special weapons
 
