@@ -1,0 +1,72 @@
+Once you start the server you must select a rol in order to play, this rol will allow you to do new stuff that people with other role can't do, the idea is to pick the one that you feel more comfortable with.
+
+Here you can read about the roles, to pick the one you want.
+
+Each role give features to ALL PLAYERS and also to only the role itself.
+
+* General features: Features that all players have access to
+* Specific of role: Features that ONLY THE PLAYERS THAT HAVE THAT ROLE WILL BE ABLE TO USE.
+
+# Doctor
+
+## General features
+
+## Specific of role
+
+***
+
+# Cheff
+
+## General features
+
+## Specific of role
+
+***
+
+# Thief
+
+## General features
+
+### Locking
+
+You can lock using a "Locker" CHESTS and DOORS (wooden and iron) with a specific password that you will know.
+This disable the interaction with the blocks, in case of the chest players without the "key" won't be able to open it, and in case of door, players without the "key" won't be able to open the door.
+
+You could give the password to your friends so they can get the key to open your chest too.
+
+## Specific of role
+
+### Lock pitching
+
+The role have an item called "Lock pitching" this allows you to open chests and doors locked. Once clicking a locked block, a gui will be displayed.
+
+![image](https://user-images.githubusercontent.com/89271913/223281627-78f22210-0d94-4284-9572-2052737e7d57.png)
+
+The 6 wools in line means the code of 6 digits that the chest has to get opened. Each chest has its own code, you must select them in order to open it.
+If you miss, the gui will be closed and you have a 25% that the item gets consumed.
+If you succeed, the wool will become green wool and you will have to try with the next one.
+
+Once you got the 6 in order, the chest will be opened, and the lock will get destroyed. (This means the chest/door isn't block anymore)
+
+Chest needs a 6 digit code
+Doors needs a 4 digit code
+
+### Running sound
+
+Thief doesn't make sound when running. (This means that the GENERAL MECHANIC of attracting zombies when running doesn't work for him)
+
+***
+
+# Gunner
+
+## General features
+
+## Specific of role
+
+***
+
+# Farmer
+
+## General features
+
+## Specific of role
