@@ -478,6 +478,14 @@ Here a couple of new features are added, these are:
 
 # Special weapons
 
+* Katana
+   * Durability: 90
+   * Damage: 7-8
+   * Range: non-restriction (vanilla)
+   * Attack speed: 32.5%
+   * Knockback: true
+> Attack on area
+
 * Flamethrower
 * Rocket launcher
 * Grenade launcher
