@@ -49,6 +49,7 @@ All these weapons need a certain type of bullet. These are:
 * .300Magnum
 * Calibre-12
 * Bengale
+* RPG Bullet
 
 ## Weapon features
 
