@@ -105,4 +105,12 @@ The gunner has its own table where with 1 gunpowder and 1 bullet shell he can cr
 
 ## General features
 
+### Fishing
+
+Thanks to this role we have a fishing rod where we can use to get some items from the sea.
+
 ## Specific of role
+
+### Fishing boost
+
+Farmer have x2 drop on fishing.
