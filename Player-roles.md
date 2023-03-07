@@ -61,7 +61,32 @@ Thief doesn't make sound when running. (This means that the GENERAL MECHANIC of 
 
 ## General features
 
+### Weapon upgrade table
+
+Thanks to the gunner, we have a weapon upgrade table where we can:
+- Add accesories to our weapons
+* Weapon butt
+* Compensator
+* Extended ammo
+* Fast reload
+* FMJ
+* Silencer
+* Triple shot (Crossbow)
+- Repair our weapon 1 time with scotch (15 of state)
+
+![image](https://user-images.githubusercontent.com/89271913/223286928-675fa3de-b961-4abf-8be7-9b6a5195c5ef.png)
+
 ## Specific of role
+
+### Weapon repair
+
+The gunner can repair one time the weapon with scotch as the same as the normal players, BUT, if he uses SCRAP, he can repair it as many times as he wants. The scrap gets consumed on repair and repairs 15 of state.
+
+### Weapon precision
+
+The gunner spawns with 30% more precision than normal players
+
+
 
 ***
 
