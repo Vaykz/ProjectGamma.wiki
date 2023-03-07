@@ -86,7 +86,18 @@ The gunner can repair one time the weapon with scotch as the same as the normal 
 
 The gunner spawns with 30% more precision than normal players
 
+### Weapon ammo
 
+The gunner has its own table where with 1 gunpowder and 1 bullet shell he can craft any of these ammo:
+
+- 5.56mm
+- 7.62mm
+- .45mm
+- Calibre-12
+- 9mm
+- .300Magnum
+
+![image](https://user-images.githubusercontent.com/89271913/223477917-7b173378-5f5e-41e3-bc90-86af98a4bc81.png)
 
 ***
 
