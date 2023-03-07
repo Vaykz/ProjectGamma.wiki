@@ -132,3 +132,10 @@ The usual chat doesn't work as normal, there are 3 cases:
    * They will receive 40% of the message correctly. Keep in mind that this means the longer the message you write, the more letters will get changed.
 * Players further than 45 blocks
    * They don't receive the message
+
+# Fishing
+
+The mechanic of fishing is modified, once you pick up a fish a gui will be displayed with 6 circles reds and one green, you have to "right click" (fish) onces the yellow circle who moves along the bar is on the green circle. This repeats 4 times increasing its speed on each stage.
+
+![image](https://user-images.githubusercontent.com/89271913/223489200-2724e04e-90b1-4fab-9231-a88e3a760778.png)
+![image](https://user-images.githubusercontent.com/89271913/223489284-1acb5924-29ae-4241-9232-3b878dc216c9.png)
