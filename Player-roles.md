@@ -116,3 +116,5 @@ Thanks to this role we have a fishing rod where we can use to get some items fro
 Farmer have x2 drop on fishing. 
 The first drop is the normal one for everyone
 And the second drop is boosted for the fisher with less trash.
+
+It has 25% of loosing the bait. (Normal is 100%)
