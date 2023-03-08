@@ -21,6 +21,10 @@ Each role give features to ALL PLAYERS and also to only the role itself.
 
 ## Specific of role
 
+### Hunger boost
+
+The cheff, each time its hunger decreases, it has 25% of recovering the hunger lost.
+
 ***
 
 # Thief
