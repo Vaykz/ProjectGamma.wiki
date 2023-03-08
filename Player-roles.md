@@ -118,3 +118,8 @@ The first drop is the normal one for everyone
 And the second drop is boosted for the fisher with less trash.
 
 It has 25% of loosing the bait. (Normal is 100%)
+
+### Stamina boost
+
+Farmer is always moving from here to there, fighting against sea when fishing, this means he can recover stamina faster than normal people.
++50% of recovering stamina (recovering doesn't mean resistance, the stamina is removed in the same speed than others, recover is 50% faster)
